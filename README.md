@@ -1,8 +1,10 @@
-- 👋 Hi, I’m @kasunr89
-- 👀 I’m interested in fullstack development in javascript
-- 🌱 I’m currently learning AWS
-- 📫 Reach out to me on kasunrc123@gmail.com
-<!---
-kasunr89/kasunr89 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### 👋 Hey, I'm Kasun!
+
+I build software, solve problems, and enjoy turning complex ideas into simple, reliable products.
+
+- 🛠️ TypeScript | Node.js | PHP | React
+- 🏗️ Backend engineering & distributed systems
+- ☁️ Cloud infrastructure & system design
+- 🚀 Passionate about product engineering and building things that matter
+
+📬 kasunrc123@gmail.com
